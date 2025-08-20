@@ -75,7 +75,7 @@ const [notes, setNotes] = useState(getInitialNotes);
           )}
           handleAddNote={addNote}
           handleDeleteNote={deleteNote}
-          handleEditNote={editNote} // ✅ Add this
+          handleEditNote={editNote}
         />
 			</div>
 		</div>
